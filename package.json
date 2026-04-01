@@ -1,0 +1,10 @@
+{
+  "name": "@decibelsystems/peers",
+  "version": "1.0.0",
+  "description": "Peer network patterns: specialist personas, discovery, and handoff protocols",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/decibelsystems/peers.git"
+  }
+}

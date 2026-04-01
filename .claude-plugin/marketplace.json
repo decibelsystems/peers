@@ -1,0 +1,16 @@
+{
+  "name": "decibelsystems-peers",
+  "description": "Decibel peers plugin — agent specialization and peer networking",
+  "owner": {
+    "name": "Decibel Systems",
+    "url": "https://github.com/decibelsystems"
+  },
+  "plugins": [
+    {
+      "name": "peers",
+      "description": "Peer network patterns: specialist personas, discovery, and handoff protocols",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

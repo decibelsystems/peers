@@ -1,0 +1,13 @@
+{
+  "name": "peers",
+  "description": "Peer network patterns: specialist personas, discovery, and handoff protocols",
+  "version": "1.0.0",
+  "author": {
+    "name": "Decibel Systems",
+    "url": "https://github.com/decibelsystems"
+  },
+  "homepage": "https://github.com/decibelsystems/peers",
+  "repository": "https://github.com/decibelsystems/peers",
+  "license": "MIT",
+  "keywords": ["decibel", "peers", "agents", "network", "specialization", "handoff"]
+}
